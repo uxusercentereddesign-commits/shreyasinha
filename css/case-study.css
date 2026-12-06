@@ -669,7 +669,6 @@ figcaption,
 .tabs .is-wide { flex: 0 0 140px; }   /* "Marketing Dashboard" stays on one line, as in the component */
 
 /* carousels whose captions run to two lines keep a fixed 40px caption box so the controls don't jump */
-.carousel--tall-caption .carousel__caption { min-height: 40px; }
 
 /* numbered notes under the Connect account screens */
 .notes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-top: 12px; counter-reset: note; }
